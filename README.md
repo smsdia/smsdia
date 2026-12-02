@@ -12,3 +12,7 @@ Kotlin과 Jetpack Compose를 중심으로 Android 앱을 개발하고 있습니�
     - 39th Android Chapter 2026.09 - ing.
     - 38th Organization Deputy Lead & Android Chapter Lead 2026.03 - 2026.09
     - 37th Android Chapter 2025.09 - 2026.02
+ 
+- **[SOPT](https://makers.sopt.org/)**
+    - 37th Android Part OB 2025.09 ~ 2026.02
+    - 36th Android Part YB 2025.03 ~ 2025.09
